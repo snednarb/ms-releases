@@ -959,6 +959,13 @@
     "Releases": [
       {
         "ServicingOption": "General Availability Channel",
+        "UpdateType": "2026-11 B",
+        "AvailabilityDate": "2026-11-10",
+        "Build": "22631.7711",
+        "KBArticle": "KB5131087"
+      },
+      {
+        "ServicingOption": "General Availability Channel",
         "UpdateType": "2026-10 OOB",
         "AvailabilityDate": "2026-10-26",
         "Build": "22631.7654",
@@ -1431,6 +1438,20 @@
   {
     "OS": "Version 24H2 (OS build 26100)",
     "Releases": [
+      {
+        "ServicingOption": "LTSC â¢ General Availability Channel",
+        "UpdateType": "2026-11 B",
+        "AvailabilityDate": "2026-11-10",
+        "Build": "26100.9974",
+        "KBArticle": "KB5132061"
+      },
+      {
+        "UpdateType": "2026.11 B",
+        "Type": "Hotpatch",
+        "AvailabilityDate": "2026-11-10",
+        "Build": "26100.9911",
+        "KBArticle": "KB5132043"
+      },
       {
         "ServicingOption": "LTSC â¢ General Availability Channel",
         "UpdateType": "2026-10 OOB",
@@ -2033,6 +2054,20 @@
     "Releases": [
       {
         "ServicingOption": "General Availability Channel",
+        "UpdateType": "2026-11 B",
+        "AvailabilityDate": "2026-11-10",
+        "Build": "26200.9974",
+        "KBArticle": "KB5132061"
+      },
+      {
+        "UpdateType": "2026.11 B",
+        "Type": "Hotpatch",
+        "AvailabilityDate": "2026-11-10",
+        "Build": "26200.9911",
+        "KBArticle": "KB5132043"
+      },
+      {
+        "ServicingOption": "General Availability Channel",
         "UpdateType": "2026-10 D",
         "AvailabilityDate": "2026-10-28",
         "Build": "26200.9818",
@@ -2360,6 +2395,13 @@
     "Releases": [
       {
         "ServicingOption": "General Availability Channel",
+        "UpdateType": "2026-11 B",
+        "AvailabilityDate": "2026-11-10",
+        "Build": "28000.3501",
+        "KBArticle": "KB5132059"
+      },
+      {
+        "ServicingOption": "General Availability Channel",
         "UpdateType": "2026-10 D",
         "AvailabilityDate": "2026-10-28",
         "Build": "28000.3365",
@@ -2503,6 +2545,20 @@
   {
     "OS": "Version 26H2 (OS build 26300)",
     "Releases": [
+      {
+        "ServicingOption": "General Availability Channel",
+        "UpdateType": "2026-11 B",
+        "AvailabilityDate": "2026-11-10",
+        "Build": "26300.9974",
+        "KBArticle": "KB5132061"
+      },
+      {
+        "UpdateType": "2026.11 B",
+        "Type": "Hotpatch",
+        "AvailabilityDate": "2026-11-10",
+        "Build": "26300.9911",
+        "KBArticle": "KB5132043"
+      },
       {
         "ServicingOption": "General Availability Channel",
         "UpdateType": "2026-10 D",

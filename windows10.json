@@ -1302,6 +1302,13 @@
     "Releases": [
       {
         "ServicingOption": "CBB â¢ CB â¢ LTSB",
+        "UpdateType": "2026-11 B",
+        "AvailabilityDate": "2026-11-10",
+        "Build": "14393.9688",
+        "KBArticle": "KB5131291"
+      },
+      {
+        "ServicingOption": "CBB â¢ CB â¢ LTSB",
         "UpdateType": "2026-10 OOB",
         "AvailabilityDate": "2026-10-26",
         "Build": "14393.9615",
@@ -4134,6 +4141,13 @@
   {
     "OS": "Version 1809 (OS build 17763)",
     "Releases": [
+      {
+        "ServicingOption": "LTSC",
+        "UpdateType": "2026-11 B",
+        "AvailabilityDate": "2026-11-10",
+        "Build": "17763.9487",
+        "KBArticle": "KB5131085"
+      },
       {
         "ServicingOption": "LTSC",
         "UpdateType": "2026-10 OOB",
@@ -7155,6 +7169,13 @@
     "Releases": [
       {
         "ServicingOption": "LTSC",
+        "UpdateType": "2026-11 B",
+        "AvailabilityDate": "2026-11-10",
+        "Build": "19044.7846",
+        "KBArticle": "KB5131096"
+      },
+      {
+        "ServicingOption": "LTSC",
         "UpdateType": "2026-10 OOB",
         "AvailabilityDate": "2026-10-26",
         "Build": "19044.7811",
@@ -7767,6 +7788,13 @@
   {
     "OS": "Version 22H2 (OS build 19045)",
     "Releases": [
+      {
+        "ServicingOption": "General Availability Channel",
+        "UpdateType": "2026-11 B",
+        "AvailabilityDate": "2026-11-10",
+        "Build": "19045.7846",
+        "KBArticle": "KB5131096"
+      },
       {
         "ServicingOption": "General Availability Channel",
         "UpdateType": "2026-10 OOB",
