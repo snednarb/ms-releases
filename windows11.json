@@ -2054,6 +2054,13 @@
     "Releases": [
       {
         "ServicingOption": "General Availability Channel",
+        "UpdateType": "2026-11 D",
+        "AvailabilityDate": "2026-11-19",
+        "Build": "26200.10075",
+        "KBArticle": "KB5132057"
+      },
+      {
+        "ServicingOption": "General Availability Channel",
         "UpdateType": "2026-11 B",
         "AvailabilityDate": "2026-11-10",
         "Build": "26200.9974",
@@ -2395,6 +2402,13 @@
     "Releases": [
       {
         "ServicingOption": "General Availability Channel",
+        "UpdateType": "2026-11 D",
+        "AvailabilityDate": "2026-11-19",
+        "Build": "28000.3620",
+        "KBArticle": "KB5132265"
+      },
+      {
+        "ServicingOption": "General Availability Channel",
         "UpdateType": "2026-11 B",
         "AvailabilityDate": "2026-11-10",
         "Build": "28000.3501",
@@ -2545,6 +2559,13 @@
   {
     "OS": "Version 26H2 (OS build 26300)",
     "Releases": [
+      {
+        "ServicingOption": "General Availability Channel",
+        "UpdateType": "2026-11 D",
+        "AvailabilityDate": "2026-11-19",
+        "Build": "26300.10075",
+        "KBArticle": "KB5132057"
+      },
       {
         "ServicingOption": "General Availability Channel",
         "UpdateType": "2026-11 B",
