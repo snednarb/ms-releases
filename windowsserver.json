@@ -4,6 +4,13 @@
     "Releases": [
       {
         "ServicingOption": "LTSB",
+        "UpdateType": "2026-12 B",
+        "AvailabilityDate": "2026-12-08",
+        "Build": "14393.9782",
+        "KBArticle": "KB5134786"
+      },
+      {
+        "ServicingOption": "LTSB",
         "UpdateType": "2026-11 B",
         "AvailabilityDate": "2026-11-10",
         "Build": "14393.9688",
@@ -1367,6 +1374,13 @@
     "Releases": [
       {
         "ServicingOption": "LTSC",
+        "UpdateType": "2026-12 B",
+        "AvailabilityDate": "2026-12-08",
+        "Build": "17763.9623",
+        "KBArticle": "KB5134640"
+      },
+      {
+        "ServicingOption": "LTSC",
         "UpdateType": "2026-11 OOB",
         "AvailabilityDate": "2026-11-13",
         "Build": "17763.9488",
@@ -2583,6 +2597,20 @@
     "Releases": [
       {
         "ServicingOption": "LTSC",
+        "UpdateType": "2026-12 B",
+        "AvailabilityDate": "2026-12-08",
+        "Build": "20348.6016",
+        "KBArticle": "KB5133464"
+      },
+      {
+        "UpdateType": "2026.12 B",
+        "Type": "Baseline (Restart)",
+        "AvailabilityDate": "2026-12-08",
+        "Build": "20348.6016",
+        "KBArticle": "KB5133464"
+      },
+      {
+        "ServicingOption": "LTSC",
         "UpdateType": "2026-11 OOB",
         "AvailabilityDate": "2026-11-13",
         "Build": "20348.5873",
@@ -3517,6 +3545,20 @@
   {
     "OS": "Windows Server 2025 (OS build 26100)",
     "Releases": [
+      {
+        "ServicingOption": "LTSC",
+        "UpdateType": "2026-12 B",
+        "AvailabilityDate": "2026-12-08",
+        "Build": "26100.34029",
+        "KBArticle": "KB5134635"
+      },
+      {
+        "UpdateType": "2026.12 B",
+        "Type": "Hotpatch",
+        "AvailabilityDate": "2026-12-08",
+        "Build": "26100.33917",
+        "KBArticle": "KB5134633"
+      },
       {
         "ServicingOption": "LTSC",
         "UpdateType": "2026-11 OOB",
