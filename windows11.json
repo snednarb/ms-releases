@@ -1447,6 +1447,13 @@
     "Releases": [
       {
         "ServicingOption": "LTSC â¢ General Availability Channel",
+        "UpdateType": "2026-12 OOB",
+        "AvailabilityDate": "2026-12-10",
+        "Build": "26100.10251",
+        "KBArticle": "KB5143579"
+      },
+      {
+        "ServicingOption": "LTSC â¢ General Availability Channel",
         "UpdateType": "2026-12 B",
         "AvailabilityDate": "2026-12-08",
         "Build": "26100.10248",
@@ -2075,6 +2082,13 @@
     "Releases": [
       {
         "ServicingOption": "General Availability Channel",
+        "UpdateType": "2026-12 OOB",
+        "AvailabilityDate": "2026-12-10",
+        "Build": "26200.10251",
+        "KBArticle": "KB5143579"
+      },
+      {
+        "ServicingOption": "General Availability Channel",
         "UpdateType": "2026-12 B",
         "AvailabilityDate": "2026-12-08",
         "Build": "26200.10248",
@@ -2437,6 +2451,13 @@
     "Releases": [
       {
         "ServicingOption": "General Availability Channel",
+        "UpdateType": "2026-12 OOB",
+        "AvailabilityDate": "2026-12-10",
+        "Build": "28000.3782",
+        "KBArticle": "KB5143578"
+      },
+      {
+        "ServicingOption": "General Availability Channel",
         "UpdateType": "2026-12 B",
         "AvailabilityDate": "2026-12-08",
         "Build": "28000.3779",
@@ -2601,6 +2622,13 @@
   {
     "OS": "Version 26H2 (OS build 26300)",
     "Releases": [
+      {
+        "ServicingOption": "General Availability Channel",
+        "UpdateType": "2026-12 OOB",
+        "AvailabilityDate": "2026-12-10",
+        "Build": "26300.10251",
+        "KBArticle": "KB5143579"
+      },
       {
         "ServicingOption": "General Availability Channel",
         "UpdateType": "2026-12 B",
